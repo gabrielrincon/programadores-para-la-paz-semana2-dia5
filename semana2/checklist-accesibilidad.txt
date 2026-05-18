@@ -1,35 +1,23 @@
-Checklist de accesibilidad – Formulario Participa
-
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
-
 1. ¿El formulario tiene un título claro?
-Respuesta:
+Sí. El formulario explica que se trata de una opinión sobre la disposición de residuos sólidos.
 
-2. ¿El formulario explica para qué se usará la información?
-Respuesta:
+2. ¿Los campos tienen etiquetas visibles?
+Sí. Todos los campos cuentan con etiquetas claras y fáciles de entender.
 
-3. ¿Cada campo tiene un label o etiqueta visible?
-Respuesta:
+3. ¿El tamaño del texto es legible?
+Sí. El texto tiene un tamaño adecuado para facilitar la lectura.
 
-4. ¿El lenguaje usado es sencillo y comprensible?
-Respuesta:
+4. ¿Existe buen contraste entre texto y fondo?
+Sí. Los colores utilizados permiten leer el contenido correctamente.
 
-5. ¿El formulario evita pedir datos innecesarios?
-Respuesta:
+5. ¿El formulario puede entenderse fácilmente?
+Sí. Las instrucciones y preguntas son claras y sencillas.
 
-6. ¿El campo principal permite escribir una propuesta o mensaje de forma clara?
-Respuesta:
+6. ¿Se solicita consentimiento para el uso de la información?
+Sí. El formulario incluye una casilla de aceptación voluntaria.
 
-7. ¿El formulario incluye una casilla o mensaje de consentimiento?
-Respuesta:
+7. ¿El diseño tiene espacios y organización adecuada?
+Sí. Los elementos están ordenados y separados correctamente.
 
-8. ¿El botón de envío tiene un texto claro?
-Respuesta:
-
-9. ¿La página se puede leer con facilidad?
-Respuesta:
-
-10. ¿Qué mejorarías del formulario para que más personas puedan usarlo?
-Respuesta:
+8. ¿El formulario promueve una participación responsable?
+Sí. Se enfoca en opiniones relacionadas con el cuidado ambiental y la comunidad.
