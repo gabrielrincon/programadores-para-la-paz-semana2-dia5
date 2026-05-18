@@ -1,60 +1,95 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Formulario Participa</title>
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Participa por un Entorno Limpio</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <main>
-    <section class="contenedor">
-      <h1>Formulario Participa</h1>
+    <main class="contenedor">
 
-      <p>
-        Este formulario permite recoger propuestas, ideas o necesidades de la comunidad.
-        La información será usada únicamente con fines de participación y organización comunitaria.
-      </p>
+        <h1>Opinión sobre la disposición de residuos sólidos</h1>
 
-      <form>
-        <div class="campo">
-          <label for="nombre">Nombre</label>
-          <input 
-            type="text" 
-            id="nombre" 
-            name="nombre" 
-            placeholder="Escribe tu nombre">
-        </div>
+        <p class="descripcion">
+            Este formulario busca conocer la opinión de la comunidad sobre el manejo
+            inadecuado de residuos sólidos y promover soluciones responsables para
+            mejorar el cuidado del medio ambiente.
+        </p>
 
-        <div class="campo">
-          <label for="propuesta">Propuesta o mensaje</label>
-          <textarea 
-            id="propuesta" 
-            name="propuesta" 
-            placeholder="Escribe tu propuesta para la comunidad"></textarea>
-        </div>
+        <form>
 
-        <div class="campo">
-          <label for="contacto">Correo o teléfono de contacto opcional</label>
-          <input 
-            type="text" 
-            id="contacto" 
-            name="contacto" 
-            placeholder="Este campo es opcional">
-        </div>
+            <label for="nombre">Nombre completo</label>
+            <input 
+                type="text" 
+                id="nombre" 
+                name="nombre"
+                placeholder="Escribe tu nombre completo"
+                required
+            >
 
-        <div class="campo">
-          <label>
-            <input type="checkbox" name="consentimiento">
-            Acepto que mi información sea usada únicamente para fines de participación comunitaria.
-          </label>
-        </div>
+            <label for="correo">Correo electrónico</label>
+            <input 
+                type="email" 
+                id="correo" 
+                name="correo"
+                placeholder="ejemplo@correo.com"
+                required
+            >
 
-        <button type="submit">Enviar participación</button>
-      </form>
-    </section>
-  </main>
+            <label for="zona">Sector o barrio afectado</label>
+            <input 
+                type="text" 
+                id="zona" 
+                name="zona"
+                placeholder="Ejemplo: Barrio San José"
+            >
+
+            <label for="problema">
+                ¿Cuál es el principal problema relacionado con los residuos sólidos?
+            </label>
+
+            <select id="problema" name="problema">
+                <option value="">Seleccione una opción</option>
+                <option>Basura en las calles</option>
+                <option>Falta de reciclaje</option>
+                <option>Malos olores</option>
+                <option>Contaminación de fuentes de agua</option>
+                <option>Acumulación de residuos</option>
+                <option>Otro</option>
+            </select>
+
+            <label for="opinion">
+                Describe tu opinión o propuesta para mejorar esta situación
+            </label>
+
+            <textarea 
+                id="opinion" 
+                name="opinion" 
+                rows="6"
+                placeholder="Escribe aquí tu opinión o propuesta..."
+                required
+            ></textarea>
+
+            <div class="consentimiento">
+
+                <input type="checkbox" id="acepto" required>
+
+                <label for="acepto">
+                    Acepto compartir esta información de manera voluntaria y autorizo
+                    su uso con fines educativos y de participación ciudadana.
+                </label>
+
+            </div>
+
+            <button type="submit">
+                Enviar opinión
+            </button>
+
+        </form>
+
+    </main>
 
 </body>
 </html>
