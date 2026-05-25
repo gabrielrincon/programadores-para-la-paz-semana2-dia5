@@ -1,8 +1,8 @@
 Reflexión de verificación responsable
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:JULIAN GALINDO
+Fecha:24/05/2026
+Nombre de la rama:JULIAN-GALINDO
 
 Escribe una reflexión de 8 a 10 líneas respondiendo las siguientes preguntas:
 
@@ -12,3 +12,7 @@ Escribe una reflexión de 8 a 10 líneas respondiendo las siguientes preguntas:
 4. ¿Qué relación tiene el formulario “Participa” con la participación ciudadana?
 
 Respuesta:
+1. No se debe compartir cualquier información sin verificar porque puede ser falsa, engañosa o causar desinformación. Compartir contenido incorrecto puede generar confusión, afectar la reputación de personas o incluso poner en riesgo a una comunidad.
+2. La verificación responsable ayuda a proteger a una comunidad porque evita la difusión de noticias falsas y promueve información confiable. Esto permite que las personas tomen decisiones informadas y mantengan un ambiente digital más seguro y respetuoso.
+3. La accesibilidad también es una forma de inclusión digital porque permite que todas las personas, incluidas aquellas con discapacidades, puedan acceder y utilizar plataformas, aplicaciones y contenidos digitales en igualdad de condiciones.
+4. El formulario “Participa” se relaciona con la participación ciudadana porque brinda a las personas un espacio para expresar opiniones, hacer propuestas o involucrarse en actividades y decisiones de la comunidad, fomentando así una comunicación activa entre ciudadanos y organizaciones.

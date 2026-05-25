@@ -1,35 +1,35 @@
 Checklist de accesibilidad – Formulario Participa
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: JULIAN GALINDO
+Fecha: 24/05/2026
+Nombre de la rama:JULIAN-GALINDO
 
 1. ¿El formulario tiene un título claro?
-Respuesta:
+Respuesta: SI PORQUE SE ESTA DEJANDO ENTENDIBLE 
 
 2. ¿El formulario explica para qué se usará la información?
-Respuesta:
+Respuesta: NO PORQUE NO HAY MUCHA INFORMACION 
 
 3. ¿Cada campo tiene un label o etiqueta visible?
-Respuesta:
+Respuesta:SI
 
 4. ¿El lenguaje usado es sencillo y comprensible?
-Respuesta:
+Respuesta:SI
 
 5. ¿El formulario evita pedir datos innecesarios?
-Respuesta:
+Respuesta:SI
 
 6. ¿El campo principal permite escribir una propuesta o mensaje de forma clara?
-Respuesta:
+Respuesta:SI
 
 7. ¿El formulario incluye una casilla o mensaje de consentimiento?
-Respuesta:
+Respuesta:NO
 
 8. ¿El botón de envío tiene un texto claro?
-Respuesta:
+Respuesta:SI
 
 9. ¿La página se puede leer con facilidad?
-Respuesta:
+Respuesta:SI
 
 10. ¿Qué mejorarías del formulario para que más personas puedan usarlo?
-Respuesta:
+Respuesta: HAY VARIAS COSAS QUE SE PUEDEN CAMBIAR 
