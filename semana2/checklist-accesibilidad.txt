@@ -1,35 +1,42 @@
 Checklist de accesibilidad – Formulario Participa
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Hailer Duvan Julio Palomino
+Fecha: 26/05/2026
+Nombre de la rama: hailer-duvan-julio-palomino
 
 1. ¿El formulario tiene un título claro?
-Respuesta:
+Respuesta: si, se ve muy visible ya que el titulo esta en negro con letras grandes
+y facil de leer, ademas tiene un fondo de un color distinto. 
 
 2. ¿El formulario explica para qué se usará la información?
-Respuesta:
+Respuesta: si, porque la idea es recoger propuesta o nesecidades con el fin de
+de que la comunidad tenga una mejor comunicacion.
 
 3. ¿Cada campo tiene un label o etiqueta visible?
-Respuesta:
+Respuesta:si
 
 4. ¿El lenguaje usado es sencillo y comprensible?
-Respuesta:
+Respuesta:la verdad si, ya que posee un tipo de letra (ARIAL) sencillo que cualquier
+persona comun la puede ler facilmente. 
 
 5. ¿El formulario evita pedir datos innecesarios?
-Respuesta:
+Respuesta:los evita claramente, ya que los que se pide no son mas aya de lo normal que
+son el nombre, telefono y su propuesta.
 
 6. ¿El campo principal permite escribir una propuesta o mensaje de forma clara?
-Respuesta:
+Respuesta:si, ya que tiene un buen tamaño y son letras sencillas facil de leer.
 
 7. ¿El formulario incluye una casilla o mensaje de consentimiento?
-Respuesta:
+Respuesta: si, al final del formulario esta el concentimento, con explicacion de su uso.
 
 8. ¿El botón de envío tiene un texto claro?
-Respuesta:
+Respuesta:si, tiene letras grandes como un subtitulo con el fondo blaco y las letras son negras
+facil de leer. 
 
 9. ¿La página se puede leer con facilidad?
-Respuesta:
+Respuesta:si, es muy faci ya que es una pagina sencilla que no tiene letras o parrafos en cada
+parte de la pantalla.
 
 10. ¿Qué mejorarías del formulario para que más personas puedan usarlo?
-Respuesta:
+Respuesta:yo le agregaria opciones ya que todos no van a tener ideas a propuestas claras,
+y si ellos ven opciones para selecionar que les llame la actencion la selecionarian. 

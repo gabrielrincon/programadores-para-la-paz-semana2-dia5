@@ -1,8 +1,8 @@
 Reflexión de verificación responsable
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Hailer Duvan Julio Palomino
+Fecha:26/05/2026
+Nombre de la rama: hailer-duvan-julio-palomino
 
 Escribe una reflexión de 8 a 10 líneas respondiendo las siguientes preguntas:
 
@@ -11,4 +11,17 @@ Escribe una reflexión de 8 a 10 líneas respondiendo las siguientes preguntas:
 3. ¿Por qué la accesibilidad también es una forma de inclusión digital?
 4. ¿Qué relación tiene el formulario “Participa” con la participación ciudadana?
 
-Respuesta:
+Respuesta:compartir información falsa sin verificar podria tarer concecuencias si es
+falsa ya que nos volveriamos conplice de esa noticia y ademas podria causar daños a otras
+personas.
+por eso tenemos la obligacion de revisar esa información antes de compartirla.
+Ademas la verificacion de informacion o de noticias ayuda a la comuniad, ya que una 
+noticia falta puede crear conflicto dentro de ella, y afectaria la convivencia de la
+ciudadania.
+la accesibilidad digital ayudada aquellas personas con discapacidas puedan tener internet
+acceso a app moviles ya que por hay pueden buscar empleos, estudiar o hacer tramites ademas
+hay citios wed con diseños legibles para la lectura en la pantalla, plataformas con buen
+contraste para facilitar la lectura de algunos y ahora ya los videos se les puede poner
+subtitulos.
+el formulario participa ayuda a que las personas se motiven a dar sus propuestas o ideas 
+y se den la oportunidad de que puedan ser escuchados.
