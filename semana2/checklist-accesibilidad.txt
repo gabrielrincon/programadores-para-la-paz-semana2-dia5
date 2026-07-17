@@ -5,28 +5,28 @@ Fecha:
 Nombre de la rama:
 
 1. ¿El formulario tiene un título claro?
-Respuesta:
+Respuesta:Está entendible
 
 2. ¿El formulario explica para qué se usará la información?
-Respuesta:
+Respuesta:Es muy transparente
 
 3. ¿Cada campo tiene un label o etiqueta visible?
-Respuesta:
+Respuesta:Estáa bien reseñada
 
 4. ¿El lenguaje usado es sencillo y comprensible?
-Respuesta:
+Respuesta:Además preico y conciso
 
 5. ¿El formulario evita pedir datos innecesarios?
-Respuesta:
+Respuesta:Solo lo util
 
 6. ¿El campo principal permite escribir una propuesta o mensaje de forma clara?
 Respuesta:
 
 7. ¿El formulario incluye una casilla o mensaje de consentimiento?
-Respuesta:
+Respuesta:Esta de facil ubicacion
 
 8. ¿El botón de envío tiene un texto claro?
-Respuesta:
+Respuesta:Está muy visible
 
 9. ¿La página se puede leer con facilidad?
 Respuesta:
